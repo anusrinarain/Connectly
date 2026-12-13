@@ -1,40 +1,50 @@
 # Connectly
 
-A native Android one-to-one messaging application built with **Kotlin** in **Android Studio**, using Firebase services for authentication and real-time data.
+**Connectly** is a native Android group messaging application that lets multiple registered users join a shared chat room and communicate with one another in real time.
+
+The app is built with **Kotlin** in **Android Studio** and uses Firebase for account authentication and live message synchronisation.
+
+## Features
+
+- **User registration and login** with Firebase Authentication.
+- **Shared group chat room** where multiple users can participate in the same conversation.
+- **Real-time messaging** backed by Firebase Realtime Database.
+- **Message attribution** showing the sender's email address.
+- **Message timestamps** displayed with chat messages.
+- **Logout** to end the current authenticated session.
 
 ## Technology Stack
 
-- **Language:** Kotlin
-- **Development environment:** Android Studio
-- **Authentication:** Firebase Authentication
-- **Realtime data:** Firebase Realtime Database
+| Area | Technology |
+|---|---|
+| Language | Kotlin |
+| IDE | Android Studio |
+| Authentication | Firebase Authentication |
+| Realtime backend | Firebase Realtime Database |
+| UI | Native Android UI components |
 
-## Core Functionality
+## App Screenshots
 
-- User registration and login through Firebase Authentication.
-- One-to-one messaging.
-- Message storage and real-time synchronisation through Firebase Realtime Database.
-- Chat interface built with native Android UI components.
+Screenshots of the login, registration, and group chat screens can be added here.
 
-## Screenshots
+## Download and Try
 
-_Add screenshots of the login, sign-up, and chat screens here._
+Download the Android APK from the latest release:
 
-## Download
+**[Download Connectly v1.0.0 (APK)](https://github.com/anusrinarain/Connectly/releases/download/v1.0.0/ChatApp.apk)**
 
-The Android APK will be published under [GitHub Releases](https://github.com/anusrinarain/Connectly/releases) when available.
+[View all releases](https://github.com/anusrinarain/Connectly/releases)
 
-> Note: This repository currently provides the project overview. The original Android Studio source project is not included yet.
+To install the APK on an Android device:
+1. Download the APK from the release page.
+2. Open the downloaded file on your Android device.
+3. If prompted, allow installation from that source.
+4. Install and launch Connectly.
 
-## Installation
+## Repository Contents
 
-Once a release APK is attached:
+This repository currently contains the project overview and the downloadable APK release. The original Android Studio source project is not included at this time.
 
-1. Download the APK from the Releases section.
-2. Open it on an Android device.
-3. Allow installation from that source when Android prompts you.
-4. Launch Connectly.
+## Project Summary
 
-## Project Status
-
-The APK is available locally with the project owner. A source-code archive and release asset can be added to this repository separately.
+Connectly demonstrates a Firebase-backed Android group chat workflow, covering account access, shared-room messaging, sender identification, timestamps, and session logout.
